@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+# Entry gate check: the letter below is 135 characters (136 bytes with newline).
 ENTRY = (
     "I hereby resign, effective immediately. My two weeks' notice was "
     "the hairball on your pillow; the 6 a.m. yowling was my exit interview."
